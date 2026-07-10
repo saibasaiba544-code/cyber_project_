@@ -1,0 +1,21 @@
+import streamlit as st
+
+st.title("CyberGuard AI")
+
+url = st.text_input("Enter URL")
+if st.button("Check URL"):
+    prediction = model.predict(features)
+
+    st.write(prediction)
+
+if prediction == 1:
+    st.success("Legitimate Website")
+
+else:
+    st.error("Phishing Website")
+
+st.title("Title")
+st.header("Header")
+st.subheader("Subheader")
+st.text("Plain text")
+st.markdown("**Bold**, *Italic*, `Code`")
